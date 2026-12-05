@@ -2,7 +2,7 @@
 
 ## This repo
 
-MIT, © 2026 Chen Bin — see `LICENSE`. I wrote the code and the documents in this repo with Hermes Agent
+MIT, © 2026 Teo Yu Dong — see `LICENSE`. I wrote the code and the documents in this repo with Hermes Agent
 under my direction, which the `author:` field of `SKILL.md` records.
 
 ## `diagram-design` — the design approach this method builds on
