@@ -1,6 +1,6 @@
 # Owner to-dos
 
-Bullets are for Chen Bin; each one says what is needed, why it blocks, and where.
+Bullets are for Teo Yu Dong; each one says what is needed, why it blocks, and where.
 
 **Open items in this file: 5 — nothing about the demo screenshots is outstanding: the three shots in
 `docs/screenshots/` are real captures of the demo pages and are wired into the README.**

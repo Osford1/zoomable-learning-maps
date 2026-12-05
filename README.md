@@ -217,7 +217,7 @@ ignored by every other viewer; the chip's `href` carries the actual navigation.
 ```
 zoomable-learning-maps/
 ├── README.md                       this file
-├── LICENSE                         MIT, © 2026 Chen Bin
+├── LICENSE                         MIT, © 2026 Teo Yu Dong
 ├── CREDITS.md                      third-party attribution, including the design system
 ├── .gitignore                      __pycache__/, *.pyc, /out/, .DS_Store, Thumbs.db
 ├── SKILL.md                        the workflow an agent reads
@@ -261,7 +261,7 @@ regenerate, or the fix is lost on the next batch run.
 
 ## Licence
 
-MIT — see `LICENSE`, © 2026 Chen Bin. `SKILL.md` keeps `license: MIT` in its frontmatter so the folder is
+MIT — see `LICENSE`, © 2026 Teo Yu Dong. `SKILL.md` keeps `license: MIT` in its frontmatter so the folder is
 still self-describing when installed on its own.
 
 ## Credits
